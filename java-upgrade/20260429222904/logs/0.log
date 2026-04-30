@@ -1,0 +1,9 @@
+2026-04-29T22:29:04.781Z [INFO] ----------------------invoke appmod-list-jdks----------------------
+2026-04-29T22:29:04.784Z [INFO] [Tool.invoke]({name: appmod-list-jdks, modelId: auto, input: {
+  "projectPath": "c:\\Users\\57311\\Documents\\LAURA 2025 1\\ANALISIS Y DESARROLLO DE SOFTWARE. (3070308)\\PROYECTO\\1. ConstrucTrack LogBook"
+}}).
+2026-04-29T22:29:04.785Z [INFO] [Tool.invoke] do invoke.
+2026-04-29T22:29:05.157Z [INFO] [Tool.invoke]({result: {
+  "message": "We found following jdks in your system:\n\n1. Java 17.0.15\n   📁 Path: C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.15.6-hotspot\\bin\n   🏷️ Source: PATH\n\n2. Java 24.0.1\n   📁 Path: C:\\Program Files (x86)\\Java\\jdk-24.0.1\\bin\n   🏷️ Source: PATH\n\nTotal: 2 JDK installation(s) found"
+}}).
+2026-04-29T22:29:05.158Z [INFO] ----------------------invoked appmod-list-jdks----------------------
